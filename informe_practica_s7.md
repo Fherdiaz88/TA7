@@ -57,20 +57,22 @@ Para realizar esta práctica, debemos tener claro los siguientes temas:
 Se implementó un Dockerfile utilizando la técnica de multi-stage build.
 <img src="img/file.jpg" width="800px" />
 
+-Paso 3: Definir las variables de env.
+<img src="img/env.jpg" width="800px" />
 
--Paso 3: Orquestación con Docker Compose.
+-Paso 4: Orquestación con Docker Compose.
 Se creó el archivo docker-compose.yml definiendo tres servicios:
 -postgres_db: Base de datos.
 -pgadmin: Interfaz gráfica de administración.
 -backend_app: La aplicación Spring Boot.
 <img src="img/yml.jpg" width="800px" />
 
--Paso 4: Despliegue de Servicios.
+-Paso 5: Despliegue de Servicios.
 Se ejecutó el comando para construir y levantar los contenedores
 <img src="img/bui.png" width="800px" />
 
 
--Paso 5: Verificación y Configuración de Base de Datos
+-Paso 6: Verificación y Configuración de Base de Datos
 
 <img src="img/admin.png" width="800px" />
 <img src="img/ad.png" width="800px" />
